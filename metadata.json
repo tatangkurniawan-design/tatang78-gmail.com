@@ -1,6 +1,6 @@
 {
-  "name": "Tata Surya Interaktif SMP",
-  "description": "Media pembelajaran interaktif topik tata surya untuk kelas 7 SMP dengan visualisasi planet 3D, kuis interaktif, dan asisten AI pintar.",
+  "name": "Tata Surya Interaktif",
+  "description": "Media pembelajaran interaktif tata surya kelas VII SMP dengan simulasi 3D dan asisten cerdas",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
